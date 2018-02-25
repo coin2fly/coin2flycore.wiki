@@ -36,7 +36,7 @@ After this, we can see our new address labeled "**MN1**". Copy this (Right Click
 
 Switch to the "Send" tab and send 1000 CTF to the address you copied earlier.
 
-Please make sure this is __**EXACTLY**__ 1000 CTF. No more. No less. Do not "Substract Fees" from it.
+<a id="exactly-1000"></a>Please make sure this is __**EXACTLY**__ 1000 CTF. No more. No less. Do not "Substract Fees" from it.
 
 ![Send -> Send](https://i.imgur.com/hU7oV7b.png)
 
@@ -355,6 +355,12 @@ tail -n 10 /home/coin2fly/sentinel-cron.log
 ```
 
 And join our [Discord for support, in the channel `#mn-help`](https://discord.gg/dK2uTN6), then mention the issue you are having.
+
+***
+
+>Q: I don't see anything when I type `masternode outputs` in the debug console
+
+That means you didn't create a transaction for [EXACTLY 1000 CTF](#exactly-1000). Please redo the transaction.
 
 # Footnotes
 

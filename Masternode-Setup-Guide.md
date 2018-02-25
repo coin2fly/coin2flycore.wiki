@@ -164,7 +164,9 @@ The short one, `1` in this case, is the index of your transaction, this is your 
 Go back to your wallet, and open up the `masternode.conf` file for editing with a Text Editor.
 
 ## Windows
-On Windows, you can just use `Tools -> Open Masternode Configuration File`, this will most likely open up Notepad and put you into edit mode.
+On Windows, you can just use `Tools -> Open Masternode Configuration File`, this will most likely open up Notepad and put you into edit mode. 
+
+_**If you are being asked to chose an application to open `.conf` files, from the list of programs installed on your computer ALWAYS choose `Notepad`. Do not open up the file with another application, as you risk breaking your wallet.**_
 
 ![Tools -> Open Masternode Configuration File](https://i.imgur.com/vs1TcfU.png)
 
@@ -176,9 +178,11 @@ You can reach this folder by using the "Go to Folder" functionality of Finder, a
 
 ![Go to Folder, macOS](https://i.imgur.com/YyhnuTM.png)
 
+Alternatively, if you could also try using the `Tools -> Open Masternode Configuration File` option, but in our test scenario it hasn't always produced the desired results of actually opening the file.
+
 ## Editing the masternode.conf file
 
-Remember the line that our Linux VPS showed us and I told you to remember?
+Remember the line that our Linux VPS showed us and _**we told you to remember**_?
 
 ```
 MN1 159.65.116.181:12225 2UD6oWT5KPmDoyNn7ZdnqAMB5iWBqL6KS9rqiaToddS8g9Yukxn txhash txindex

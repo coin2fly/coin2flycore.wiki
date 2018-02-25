@@ -295,6 +295,63 @@ In the case of wanting to run multiple masternodes of the same coin on the same 
 
 **_Please keep in mind that this is not something we support and we do not encourage users to do this. You are on your own if you attempt this without the proper knowledge!_**
 
+# Common Questions
+
+><a id="PRE_ENABLED">Q:</a> How long will it take for my masternode to show up as `ENABLED` after I hit `START MISSING`?
+
+This can vary from 5 minutes to 60 minutes, assuming you did everything correctly.
+
+>Q: When do I start getting payments?
+
+As of currently writing this, based on the information of taken from [masternodes.online](https://masternodes.online/currencies/CTF), the reward frequency is `3h 20m 4s`. That means you should be expecting your first reward in a bit more time than that (worst case scenario it's double that amount of time).
+
+After the first initial payment, you will start receiving rewards regularly. 
+
+_Keep in mind that as time passes by and more masternodes are being created for this coin, the interval between rewards will increase._
+
+***
+
+><a id="EXPIRED-MISSING">Q:</a> Help! I started my Wallet and my node shows as `EXPIRED` or `MISSING`!
+
+**_Do not trust the status shown in your wallet if that wallet is not running 24/7 and connected to the network all the time._**
+
+As you start your Wallet on your personal computer, it takes a bit of time for it to sync with the network properly and get the status of all nodes on the network, as a result, please try to use external sources to check for the status of your node.
+
+As an external source, you can create an account (seed) at [masternodes.online](https://masternodes.online/monitoring/), then add your VPS' IP address for monitoring. This will show you the status of your node as seen by the network. If this shows your node all green (ACTIVE / ONLINE -> `ENABLED`), then you're all good and you should just wait for your wallet to sync up.
+
+As all things, even [masternodes.online](https://masternodes.online/monitoring/) is susceptible to errors. When in doubt, you can also log on to your Linux VPS and use this command (replace `159.65.116.181` with your VPS' IP Address)
+
+```
+coin2fly-cli masternodelist full 159.65.116.181
+```
+
+This will show up something similar to:
+
+```json
+{
+  "957c2601ba1212702fcb9c5b735099c77dc743c54f68040e35595ae94b397b46-1": "           ENABLED 70208 CHq13F3kii9eZWP413pBtYyp2Rt6FAn9T3 1519600134     4554          0      0 159.65.116.181:12225"
+}
+```
+As you can see, in this example, the node's status is `ENABLED`.
+
+If both [masternodes.online](https://masternodes.online/monitoring/) and the command you run above shows that your status is `NEW_START_REQUIRED` or `EXPIRED`, then unfortunately your node encountered some issues and is no longer in sync with the network. If this is the case, you will need to re-start the node from your wallet.
+
+***
+
+><a id="WATCHDOG_EXPIRED">Q:</a> Help! My node shows up as `WATCHDOG_EXPIRED`
+
+There could be multiple issues as to why your node is suddenly in `WATCHDOG_EXPIRED`. 
+
+Most common case is that you did not use the script (command) provided in the [Setting up the Daemon - The Linux Part](#setting-up-the-daemon---the-linux-part) section of this guide and you do not have a functioning `sentinel` installed. 
+
+In case you did use the guide and you are still having that issue, please gather a bit of information from your `sentinel-log` using the command:
+
+```
+tail -n 10 /home/coin2fly/sentinel-cron.log
+```
+
+And join our [Discord for support, in the channel `#mn-help`](https://discord.gg/dK2uTN6), then mention the issue you are having.
+
 # Footnotes
 
 <a id="1">1</a>: This is a referral link. If you sign up using this link and stay as an active customer, we will receive some free credit, too. You will also start with $10 free credit - just enough to run your VPS for free for a period of 2 months.

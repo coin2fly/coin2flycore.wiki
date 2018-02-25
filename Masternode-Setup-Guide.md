@@ -66,7 +66,7 @@ Now the droplet will be deployed with your choice of Linux distribution (Ubuntu 
 
 ![Deploying...](https://i.imgur.com/IK2ezDh.png)
 
-Meanwhile, if you haven't already, [Download and Install PuTTY](https://the.earth.li/~sgtatham/putty/latest/w32/putty-0.70-installer.msi), if you are using **Windows**. If you are using **macOS, skip a bit ahead**.
+Meanwhile, if you haven't already, [Download and Install PuTTY](https://the.earth.li/~sgtatham/putty/latest/w32/putty-0.70-installer.msi), if you are using **Windows**. If you are using [**if you are on macOS, skip a bit ahead**](#if-you-are-on-macos).
 
 After the deployment process has been completed (should take just a few seconds), you will receive an e-mail with the **credentials** (username & password) as well as the **IP address** of your newly deployed droplet.
 
@@ -114,7 +114,7 @@ This is a single line, needs to be pasted as is in the console. After this, you 
 
 ![Paste the command, and hit Enter!](https://i.imgur.com/sqnszBP.png)
 
-Once you start enter, this will do all the work required to set up a master node. _If you are curious on what goes on there, please refer to the end of this guide._
+Once you hit `Enter`, this will do all the work required to set up a master node. _If you are curious on what goes on there, please refer to the end of this guide._
 
 This will take about 2-3 minutes, depending on the speed of your VPS.
 
@@ -254,3 +254,49 @@ Which, in case everything is right and the node has been started, will show you:
 ```
 Masternode successfully started
 ```
+
+# Technical Questions
+
+> Q: Is this installing the daemon as `root`? Isn't that dangerous?
+
+This script sets up a new user to run the daemon called `coin2fly`.
+
+Further more, it sets up the whole environment to run the `coin2flyd` daemon only under the `coin2fly` user.
+
+To be more specific:
+* It sets up a wrapper (under `/usr/local/bin/coin2flyd`) that intercepts any manual start-ups by the root user, and switches the context to the `coin2fly` user.
+* It sets up the required system unit files for `systemd` that will automatically start the daemon on boot. This is true for all Ubuntu versions after (and including) Ubuntu 16.04.
+* We are also attempting to set up an `upstart` job on Ubuntu 14.04, if the user is so inclined to attempt running it on that version. Please be aware that this is not fully tested and it's not something we recommend doing.
+* We are setting up the `RPC` credentials for the `coin2fly-cli` command so the user can properly call the command even as `root` and reach the proper daemon
+
+***
+
+> Q: Where are the config files on the Linux VPS located?
+
+The config file is located under the `.coin2flycore` directory under the `coin2fly`'s user home directory.
+
+Specifically, the `coin2fly.conf` file is located at: `/home/coin2fly/.coin2flycore/coinf2fly.conf`
+
+***
+
+> Q: Can I run multiple Masternodes on the same VPS?
+
+Short version: **Yes**. But not for the same coin, not as simple.
+
+Long version: **Depends**.
+
+For most cryptocurrencies, there is a specific _PORT number_ (for `coin2fly` this is `12225`) that the daemon has to listen for connections from the rest of the network. This port can only be in use by one specific application (program) running at the same time. In case there are multiple coins that share the same port number, that means only one of them will be able to LISTEN for connections.
+
+In the case of different coins, as long as the port numbers don't conflict, you can run multiple coin masternodes on the same VPS and you will probably be fine.
+
+This, of course, is true only if you have enough system resources (CPU, RAM, IOPS etc.) to allow all coins' masternodes to run fluently and not fall behind the network.
+
+In the case of wanting to run multiple masternodes of the same coin on the same VPS (or, even coins that use the same port number), things get a bit more complicated, as you will have to make use of multiple IP addresses, and mess around manually with config files to make sure each masternode listens on it's own IP address.
+
+**_Please keep in mind that this is not something we support and we do not encourage users to do this. You are on your own if you attempt this without the proper knowledge!_**
+
+# Footnotes
+
+<a id="1">1</a>: This is a referral link. If you sign up using this link and stay as an active customer, we will receive some free credit, too. You will also start with $10 free credit - just enough to run your VPS for free for a period of 2 months.
+
+<a id="2">2</a>: **Droplet** is what Digital Ocean calls their VPS.

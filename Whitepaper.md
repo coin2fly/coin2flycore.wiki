@@ -165,9 +165,14 @@ This paper introduces various elements to improve the design of Dash, resulting 
 ### References
 
 1>*[A History of Bitcoin.](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3047875) *Monetary Economics: International Financial Flows, Financial Crises, Regulation & Supervision eJournal*. Social Science Research Network (SSRN). Accessed 8 January 2018.
+
 2>*Nakamoto, Satoshi (31 October 2008). **["Bitcoin: A Peer-to-Peer Electronic Cash System*"](https://bitcoin.org/bitcoin.pdf)* **(PDF)**. bitcoin.org. **[Archive*d](https://web.archive.org/web/20140320135003/https://bitcoin.org/bitcoin.pdf)* **(PDF)** from the original on 20 March 2014. Retrieved 28 April 2014.*
+
 3>*Nakamoto, Satoshi (9 January 2009). **["Bitcoin v0.1 released*"](http://www.mail-archive.com/cryptography@metzdowd.com/msg10142.html)*. **[Archive*d](https://web.archive.org/web/20140326174921/http://www.mail-archive.com/cryptography%40metzdowd.com/msg10142.html)* from the original on 26 March 2014.*
+
 4>*Dash: A Privacy-Centric Crypto-Currency(2018)* [https://github.com/dashpay/dash/wiki/Whitepaper](https://github.com/dashpay/dash/wiki/Whitepaper)
+
 5>*Understanding the Governance and Budget System https://dashpay.atlassian.net/wiki/spaces/DOC/pages/8585240/Understanding+the+Governance+and+Budget+System*
+
 6>*[Stronger Key Derivation Via Sequential Memory-Hard Function*s](http://www.tarsnap.com/scrypt/scrypt.pdf)*, Colin Percival*
 

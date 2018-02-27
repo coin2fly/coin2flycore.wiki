@@ -8,7 +8,7 @@ Dak Gonzalez – gdak@coin2fly.com
 
 **1 Introduction**
 
-Bitcoin was launched in January 2008 as a concept [1] with a whitepaper titled "Bitcoin: ​A Peer-to-Peer​ Electronic​ Cash​ System" and authored with a *nom de plume* as Satoshi Nakamoto [2]. This​ paper described a system ​for ​a peer-to-peer ​network ​that ​would develop ​a​ “system​ ​for ​electronic​ ​transactions​ ​without​ ​relying​ ​on trust” [2].​  
+Bitcoin was launched in January 2008 as a concept [1] with a whitepaper titled "Bitcoin: A Peer-to-Peer Electronic Cash​ System" and authored with a *nom de plume* as Satoshi Nakamoto [2]. This​ paper described a system ​for ​a peer-to-peer ​network ​that ​would develop ​a​ “system​ ​for ​electronic​ ​transactions​ ​without​ ​relying​ ​on trust” [2].​  
 
 Nakamoto implemented the bitcoin software as open source code and released it in January 2009 on SourceForge [3]. The identity of Nakamoto remains unknown.
 
@@ -26,8 +26,7 @@ Coin2Fly is designed from a Dash/AltCoin fork to make one major addition and imp
 
 The Coin2Fly network adds a new class of node—the AppNode. This is a full node as the Masternode is, but it adds an application API that uses the blockchain as data storage. Multiple networks of the type AppNode would be developed depending on the application that they support. As an example, AppNodes could be of the type PilotLognode, AirTaxinode, AirplaneLognode, FlySharenode, and so on.
 
-![image alt text](image_0.png)
-
+![](http://i65.tinypic.com/2hdoets.png)
 
 Each of these specialized nodes will have different levels of complexity and will have a demand for a different level of hardware capacity. A weight property will be added to each node associated with the level of complexity. This will be calculated using the following formula:
 
@@ -57,7 +56,7 @@ The reward programs for Masternodes and AppNodes are very similar to the Dash Ma
 
 The Masternode and AppNode rewards programs are a fixed percentage of the reward per block, and Masternode and AppNode network node rewards fluctuate. Expected daily Masternode and AppNode rewards will vary according to the current total count of active Masternodes and AppNodes for their respective queues.
 
-![image alt text](image_1.png)
+![](http://i67.tinypic.com/jrr9rl.png)
 
 4.2.1 Masternode reward (Identical from the Dash coin)
 
@@ -69,7 +68,7 @@ Where:
 *n* is the number of Masternodes an operator controls
 *t* is the total number of Masternodes
 *r* is the current block reward (averaging about 5 CTF)
-*b* is the number of blocks in an average day. For the CTF network this is usually 576
+*b* is the number of blocks in an average day. For the CTF network, this is usually 576
 *a* is the average Masternode payment (45% of the average block amount).
 
 4.2.2 AppNode reward
@@ -118,7 +117,7 @@ For(AppNode in AppNodes){
 
 }
 
-The addition of the AppNode’s weight is a necessity to differentiate AppNodes that have light demand for computer power and storage from others that will need heavy calculations and high storage. To incentivize the creation and maintenance of such AppNodes, a weight system is created that will give those nodes a reward priority in the reward ordering.
+The addition of the AppNode’s weight is a necessity to differentiate AppNodes that have light demand for ccomputingpower and storage from others that will need heavy calculations and high storage. To incentivize the creation and maintenance of such AppNodes, a weight system is created that will give those nodes a reward priority in the reward orders.
 
 The Dash network added a reward system for Masternodes, and the Coin2Fly network is adding a new network tier that will have different types of nodes depending the type of app that they will be supporting. 
 

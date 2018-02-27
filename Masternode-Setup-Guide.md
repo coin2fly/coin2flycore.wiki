@@ -143,6 +143,8 @@ Please note the following information:
 
 This concludes the Linux VPS part.
 
+<sub>_The script will generate a new private key each time it's being run. If you would like to use your already generated private key (maybe you are reinstalling?), please read the [Common Question section](#use-my-key)._</sub>
+
 # Back to the Wallet!
 
 There are very few operations you need to do now.
@@ -305,6 +307,8 @@ In the case of wanting to run multiple masternodes of the same coin on the same 
 
 This can vary from 5 minutes to 60 minutes, assuming you did everything correctly.
 
+***
+
 >Q: When do I start getting payments?
 
 As of currently writing this, based on the information of taken from [masternodes.online](https://masternodes.online/currencies/CTF), the reward frequency is `3h 20m 4s`. That means you should be expecting your first reward in a bit more time than that (worst case scenario it's double that amount of time).
@@ -361,6 +365,19 @@ And join our [Discord for support, in the channel `#mn-help`](https://discord.gg
 >Q: I don't see anything when I type `masternode outputs` in the debug console
 
 That means you didn't create a transaction for [EXACTLY 1000 CTF](#exactly-1000). Please redo the transaction.
+
+***
+
+><a id="use-my-key">Q:</a> I don't want to change my `masternode.conf`, I'm just reinstalling the Linux VPS and I would like to use my old key. Do I have to change config files in Linux?
+
+No. The script allows to set a pre-generated key to use. **Before** you run the command that is presented in this guide, all you have to do is type the following:
+```bash
+export MNKEY="2TovztxxfZKHtmVMvDyJAeRSPgYzsvQQK6rKZL3NxNDyANmiEJp"
+```
+Everything else remains unchanged.
+
+***
+
 
 # Footnotes
 

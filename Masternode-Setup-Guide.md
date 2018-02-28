@@ -327,7 +327,9 @@ As you start your Wallet on your personal computer, it takes a bit of time for i
 
 As an external source, you can create an account (seed) at [masternodes.online](https://masternodes.online/monitoring/), then add your VPS' IP address for monitoring. This will show you the status of your node as seen by the network. If this shows your node all green (ACTIVE / ONLINE -> `ENABLED`), then you're all good and you should just wait for your wallet to sync up.
 
-As all things, even [masternodes.online](https://masternodes.online/monitoring/) is susceptible to errors. When in doubt, you can also log on to your Linux VPS and use this command (replace `159.65.116.181` with your VPS' IP Address)
+Another source for the status of your node is [mn.zone](http://fly.mn.zone/) which shows the current masternode list.
+
+As all things, even [masternodes.online](https://masternodes.online/monitoring/) or [mn.zone](http://fly.mn.zone/) are susceptible to errors. When in doubt, you can also log on to your Linux VPS and use this command (replace `159.65.116.181` with your VPS' IP Address)
 
 ```
 coin2fly-cli masternodelist full 159.65.116.181

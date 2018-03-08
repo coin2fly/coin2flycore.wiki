@@ -1,8 +1,6 @@
 ## Coin2Fly: A crypto-currency based on Dash with a three-tier network (AppNode) for the General Aviation industry
 
-Clive Rudd– [clive](mailto:clive@coin2fly.com)[@coin2fly.com](mailto:clive@coin2fly.com)
-
-Dak Gonzalez – gdak@coin2fly.com
+Clive Rudd– [clive](mailto:clive@coin2fly.com)
 
 **_Abstract_***. This paper presents a crypto-currency based on Dash, with improvements such as a three-tier incentivized network. It has a Masternode as in the Dash network and a new added network, the AppNode network. Included are Dash improvements over Bitcoin such as "PrivateSend, for increasing fungibility and InstantSend, which allows instant transaction confirmation without a centralized authority". The Coin2Fly network uses Neoscript instead of X11 to empower users with weak hardware to verify transactions.*
 

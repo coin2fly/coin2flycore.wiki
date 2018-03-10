@@ -376,6 +376,9 @@ No. The script allows to set a pre-generated key to use. **Before** you run the 
 ```bash
 export MNKEY="2TovztxxfZKHtmVMvDyJAeRSPgYzsvQQK6rKZL3NxNDyANmiEJp"
 ```
+
+Replace `2TovztxxfZKHtmVMvDyJAeRSPgYzsvQQK6rKZL3NxNDyANmiEJp` with your old key.
+
 Everything else remains unchanged.
 
 ***

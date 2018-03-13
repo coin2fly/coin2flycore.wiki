@@ -174,7 +174,7 @@ _**If you are being asked to chose an application to open `.conf` files, from th
 
 ## macOS
 
-On macOS, you will manually have to open the `masternode.conf` file located in `~/Library/Application Support/Coin2Fly/` with a Text Editor. Please **do not use** "Microsoft Word" for it, as that will mess up the file and you will be unable to open up your Wallet without fixing this.
+On macOS, you will manually have to open the `masternode.conf` file located in `~/Library/Application Support/Coin2FlyCore/` with a Text Editor. Please **do not use** "Microsoft Word" for it, as that will mess up the file and you will be unable to open up your Wallet without fixing this.
 
 You can reach this folder by using the "Go to Folder" functionality of Finder, as per screenshot:
 
